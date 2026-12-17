@@ -1,0 +1,9 @@
+name: facultatif
+on: pull_request
+permissions: {}
+jobs:
+  facultatif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: "true"
