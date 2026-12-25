@@ -6,4 +6,5 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - run: "true"
+      - run: |
+          printf '\033[31mErreur : total attendu 3, obtenu 2\033[0m\n'; exit 1
