@@ -6,4 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - run: "true"
+      - run: |
+          echo "Erreur : total attendu 3, obtenu 2"
+          exit 1
